@@ -1,0 +1,21 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+.env
+.env.local
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+android/.gradle/
+ios/Pods/
+
+# Prisma
+apps/api/prisma/migrations/dev.db
